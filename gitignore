@@ -1,0 +1,18 @@
+# Data and generated artefacts
+data/
+outputs/
+*.pt
+*.csv
+!docs/**/*.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
